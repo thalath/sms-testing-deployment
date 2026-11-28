@@ -4,4 +4,4 @@ flask-cors==6.0.5
 flask-migrate==4.1.0
 python-dotenv
 psycopg2-binary==2.9.13
-mashmallow==4.4.0
+marshmallow==4.4.0
